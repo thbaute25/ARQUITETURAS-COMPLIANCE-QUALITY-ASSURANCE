@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2700" height="3105" viewBox="0 0 2700 3105" style="background:rgba(0,0,0,0);">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#DCC96F"/>
+    </marker>
+    <filter id="shadow" x="-15%" y="-15%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="2700" height="3105" fill="#3C4043" opacity="0.95"/>
+  <g transform="scale(1.35)">
+    <rect x="50" y="60" width="1880" height="2100" rx="30" ry="30" fill="none" stroke="#ffd54f33" stroke-width="2"/>
+    <text x="1000.0" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="700" fill="#E6E6E6" text-anchor="middle">Sistema OPME – Visão da Arquitetura (TOGAF Fase A)</text>
+    <text x="1000.0" y="140" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#DADADA" text-anchor="middle">Fase A – Architecture Vision | Framework TOGAF 10 | Linguagem ArchiMate</text>
+    <g id="stake_hospital">
+      <rect x="120.0" y="200.0" width="280" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="260" y="235" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Stakeholder</text>
+      <text x="260" y="260.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Hospital</text>
+    </g>
+    <g id="stake_distribuidora">
+      <rect x="460.0" y="200.0" width="280" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="600" y="235" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Stakeholder</text>
+      <text x="600" y="260.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Distribuidora</text>
+    </g>
+    <g id="stake_compras">
+      <rect x="860.0" y="200.0" width="280" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="1000" y="235" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Stakeholder</text>
+      <text x="1000" y="260.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Setor de Compras</text>
+    </g>
+    <g id="stake_compliance">
+      <rect x="1260.0" y="200.0" width="280" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="1400" y="235" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Stakeholder</text>
+      <text x="1400" y="260.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Setor de Compliance</text>
+    </g>
+    <g id="stake_diretoria">
+      <rect x="1600.0" y="200.0" width="280" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="1740" y="235" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Stakeholder</text>
+      <text x="1740" y="260.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Diretoria Executiva</text>
+    </g>
+    <g id="driver_rastreabilidade">
+      <rect x="200.0" y="580.0" width="280" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="340" y="615" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Driver</text>
+      <text x="340" y="640.0" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Falta de Rastreabilidade dos Materiais OPME (Órteses, Próteses e Materiais Especiais)</text>
+    </g>
+    <g id="driver_consignacoes">
+      <rect x="680.0" y="580.0" width="280" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="820" y="615" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Driver</text>
+      <text x="820" y="640.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Dificuldade no Controle de Consignações</text>
+    </g>
+    <g id="driver_custos">
+      <rect x="1040.0" y="580.0" width="280" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="1180" y="615" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Driver</text>
+      <text x="1180" y="640.0" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Altos Custos e Risco de Perdas Hospitalares</text>
+    </g>
+    <g id="driver_compliance">
+      <rect x="1520.0" y="580.0" width="280" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="1660" y="615" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Driver</text>
+      <text x="1660" y="640.0" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Exigência de Compliance com Normas da ANVISA</text>
+    </g>
+    <g id="goal_conformidade">
+      <rect x="200.0" y="960.0" width="280" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="340" y="995" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Goal</text>
+      <text x="340" y="1020.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Garantir Conformidade Regulatória</text>
+    </g>
+    <g id="goal_eficiencia">
+      <rect x="680.0" y="960.0" width="280" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="820" y="995" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Goal</text>
+      <text x="820" y="1020.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Aumentar Eficiência Operacional</text>
+    </g>
+    <g id="goal_perdas">
+      <rect x="1040.0" y="960.0" width="280" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="1180" y="995" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Goal</text>
+      <text x="1180" y="1020.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Reduzir Perdas e Riscos Financeiros</text>
+    </g>
+    <g id="goal_decisao">
+      <rect x="1520.0" y="960.0" width="280" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="1660" y="995" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Goal</text>
+      <text x="1660" y="1020.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Melhorar a Tomada de Decisão com Dados</text>
+    </g>
+    <g id="outcome_sistema">
+      <rect x="160.0" y="1340.0" width="360" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="340" y="1375" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Outcome</text>
+      <text x="340" y="1400.0" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Sistema Automatizado de Controle de Materiais OPME (Órteses, Próteses e Materiais Especiais)</text>
+    </g>
+    <g id="outcome_reducao">
+      <rect x="640.0" y="1340.0" width="360" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="820" y="1375" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Outcome</text>
+      <text x="820" y="1400.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Redução de 30% nas Perdas Hospitalares</text>
+    </g>
+    <g id="outcome_dashboards">
+      <rect x="1000.0" y="1340.0" width="360" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="1180" y="1375" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Outcome</text>
+      <text x="1180" y="1400.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Dashboards e Relatórios de Compliance</text>
+    </g>
+    <g id="outcome_rastreamento">
+      <rect x="1480.0" y="1340.0" width="360" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="1660" y="1375" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Outcome</text>
+      <text x="1660" y="1400.0" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Rastreamento Completo de Lote, Série e Validade</text>
+    </g>
+    <g id="cap_monitoramento">
+      <rect x="160.0" y="1720.0" width="360" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="340" y="1755" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Capability</text>
+      <text x="340" y="1780.0" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Monitoramento em Tempo Real de Estoque e Cirurgias</text>
+    </g>
+    <g id="cap_consignacao">
+      <rect x="640.0" y="1720.0" width="360" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="820" y="1755" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Capability</text>
+      <text x="820" y="1780.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Controle Automatizado de Consignação</text>
+    </g>
+    <g id="cap_gestao">
+      <rect x="1000.0" y="1720.0" width="360" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="1180" y="1755" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Capability</text>
+      <text x="1180" y="1780.0" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Gestão de Validade, Lote e Rastreabilidade</text>
+    </g>
+    <g id="cap_relatorios">
+      <rect x="1480.0" y="1720.0" width="360" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="1660" y="1755" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Capability</text>
+      <text x="1660" y="1780.0" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Relatórios Preditivos e Indicadores de Performance</text>
+    </g>
+    <g id="value_final">
+      <rect x="770.0" y="2060.0" width="460" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="1000.0" y="2095" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Value</text>
+      <text x="1000.0" y="2120.0" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Confiabilidade, Eficiência e Redução de Riscos Operacionais</text>
+    </g>
+    <g id="constraint_anvisa">
+      <rect x="-60.0" y="580.0" width="360" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="120" y="615" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Constraint</text>
+      <text x="120" y="640.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Regras e Padrões ANVISA (RDC 185/2001)</text>
+    </g>
+    <g id="constraint_erp">
+      <rect x="-60.0" y="1340.0" width="360" height="120" rx="4" ry="4" fill="#F4E8A8" stroke="#D6C97E" stroke-width="1.2" filter="url(#shadow)"/>
+      <text x="120" y="1375" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#2E2E2E" text-anchor="middle">Constraint</text>
+      <text x="120" y="1400.0" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#2E2E2E" text-anchor="middle" dominant-baseline="middle">Integração Obrigatória com ERP Hospitalar</text>
+    </g>
+    <path d="M 260 320.0 L 260 360.0 L 260 540.0 L 340 540.0 L 340 580.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 600 320.0 L 600 360.0 L 600 540.0 L 820 540.0 L 820 580.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 1000 320.0 L 1000 360.0 L 1000 540.0 L 1180 540.0 L 1180 580.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 1400 320.0 L 1400 360.0 L 1400 540.0 L 1660 540.0 L 1660 580.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 1740 320.0 L 1660 960.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 340 700.0 L 340 740.0 L 340 920.0 L 340 920.0 L 340 960.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 820 700.0 L 820 740.0 L 820 920.0 L 820 920.0 L 820 960.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 1180 700.0 L 1180 740.0 L 1180 920.0 L 1180 920.0 L 1180 960.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 1660 700.0 L 1660 740.0 L 1660 920.0 L 1660 920.0 L 1660 960.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 340 1080.0 L 340 1120.0 L 340 1300.0 L 340 1300.0 L 340 1340.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 820 1080.0 L 820 1120.0 L 820 1300.0 L 820 1300.0 L 820 1340.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 1180 1080.0 L 1180 1120.0 L 1180 1300.0 L 1180 1300.0 L 1180 1340.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 1660 1080.0 L 1660 1120.0 L 1660 1300.0 L 1660 1300.0 L 1660 1340.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 340 1460.0 L 340 1500.0 L 340 1680.0 L 340 1680.0 L 340 1720.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 820 1460.0 L 820 1500.0 L 820 1680.0 L 820 1680.0 L 820 1720.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 1180 1460.0 L 1180 1500.0 L 1180 1680.0 L 1180 1680.0 L 1180 1720.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 1660 1460.0 L 1660 1500.0 L 1660 1680.0 L 1660 1680.0 L 1660 1720.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 340 1840.0 L 340 1880.0 L 340 2020.0 L 1000.0 2020.0 L 1000.0 2060.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 820 1840.0 L 820 1880.0 L 820 2020.0 L 1000.0 2020.0 L 1000.0 2060.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 1180 1840.0 L 1180 1880.0 L 1180 2020.0 L 1000.0 2020.0 L 1000.0 2060.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 1660 1840.0 L 1660 1880.0 L 1660 2020.0 L 1000.0 2020.0 L 1000.0 2060.0" fill="none" stroke="#DCC96F" stroke-width="1" marker-end="url(#arrow)"/>
+    <path d="M 300.0 640 L 300.0 580.0 L 200.0 580.0 L 200.0 640" fill="none" stroke="#E8DFA6" stroke-width="1.4" stroke-dasharray="4 8" marker-end="url(#arrow)"/>
+    <path d="M 300.0 640 L 250.0 640 L 250.0 1020 L 200.0 1020" fill="none" stroke="#E8DFA6" stroke-width="1.4" stroke-dasharray="4 8" marker-end="url(#arrow)"/>
+    <path d="M 300.0 640 L 300.0 700.0 L 160.0 700.0 L 160.0 1460.0 L 160.0 1400" fill="none" stroke="#E8DFA6" stroke-width="1.4" stroke-dasharray="4 8" marker-end="url(#arrow)"/>
+    <path d="M 300.0 1400 L 300.0 1340.0 L 1040.0 1340.0 L 1040.0 580.0 L 1040.0 640" fill="none" stroke="#E8DFA6" stroke-width="1.4" stroke-dasharray="4 8" marker-end="url(#arrow)"/>
+    <path d="M 300.0 1400 L 650.0 1400 L 650.0 1400 L 1000.0 1400" fill="none" stroke="#E8DFA6" stroke-width="1.4" stroke-dasharray="4 8" marker-end="url(#arrow)"/>
+    <path d="M 300.0 1400 L 300.0 1460.0 L 1480.0 1460.0 L 1480.0 1840.0 L 1480.0 1780" fill="none" stroke="#E8DFA6" stroke-width="1.4" stroke-dasharray="4 8" marker-end="url(#arrow)"/>
+    <text x="1000.0" y="2120" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#E6E6E6" text-anchor="middle">Elementos utilizados: Stakeholder, Driver, Goal, Outcome, Capability, Value, Constraint</text>
+    <text x="1000.0" y="2160" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#C7C7C7" text-anchor="middle">Modelo desenvolvido por: Thomas Henrique Baute | FIAP – 2TDS | Ferramenta: Archi (ArchiMate 3.2)</text>
+  </g>
+</svg>
